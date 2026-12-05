@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f7f5">
+  <meta name="description" content="AETHER AI is a clean, thoughtful AI workspace.">
+  <title>AETHER AI — Think clearly.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Aether AI home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span>AETHER<span class="brand-light"> AI</span></span>
+      </a>
+
+      <button class="new-chat" id="newChatBtn"><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
+
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active" id="chatNav"><span class="nav-icon">◫</span> Assistant</button>
+      <button class="nav-item" id="historyNav"><span class="nav-icon">◷</span> History</button>
+
+      <div class="history-heading">
+        <span class="side-label">RECENT</span>
+        <button class="icon-button tiny" id="clearHistoryBtn" title="Clear saved chats" aria-label="Clear saved chats">⌫</button>
+      </div>
+      <div class="history-list" id="historyList">
+        <p class="empty-history">Your conversations will appear here.</p>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="status-row"><span class="status-dot"></span><span id="connectionLabel">Ready when you are</span></div>
+        <button class="profile-row" id="themeBtn">
+          <span class="avatar">A</span>
+          <span class="profile-copy"><strong>Aether workspace</strong><small>Personal edition</small></span>
+          <span class="theme-icon" id="themeIcon">☾</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="topbar-context"><span class="context-dot"></span> AI ASSISTANT <span class="slash">/</span> <span id="topbarTitle">New conversation</span></div>
+        <div class="topbar-actions">
+          <span class="secure-label"><span>⌑</span> Private workspace</span>
+          <button class="icon-button" id="topThemeBtn" aria-label="Toggle theme">◐</button>
+        </div>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-orb"><div class="orb-core"></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div></div>
+          <p class="eyebrow">A LITTLE CLARITY GOES A LONG WAY</p>
+          <h1>Think clearly.<br><span>Make something</span> happen.</h1>
+          <p class="welcome-copy">A thoughtful AI assistant for ideas, learning, writing and the things you're curious about.</p>
+          <div class="suggestion-grid">
+            <button class="suggestion" data-prompt="Help me understand a difficult topic step by step."><span class="suggestion-symbol violet">✳</span><span><strong>Learn something</strong><small>Make complex ideas simple</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Help me brainstorm a creative project idea."><span class="suggestion-symbol orange">⌁</span><span><strong>Explore an idea</strong><small>Turn a thought into a plan</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Help me write something clear and engaging."><span class="suggestion-symbol blue">✎</span><span><strong>Write with focus</strong><small>Find the right words</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="Give me a small coding project and guide me through it."><span class="suggestion-symbol green">&lt;/&gt;</span><span><strong>Build something</strong><small>Code, create and improve</small></span><span class="suggestion-arrow">↗</span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="promptInput" rows="1" maxlength="6000" placeholder="Ask anything..." aria-label="Message Aether AI"></textarea>
+          <div class="composer-bottom">
+            <div class="composer-hint"><span class="sparkle">✳</span> Clear thoughts start here <span class="hint-divider">·</span> <kbd>Enter</kbd> to send</div>
+            <button class="send-button" id="sendBtn" type="submit" aria-label="Send message"><span>Send</span><span class="send-arrow">↑</span></button>
+          </div>
+        </form>
+        <p class="disclaimer">AETHER AI can make mistakes. Check important information.</p>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
