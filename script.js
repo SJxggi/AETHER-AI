@@ -1,5 +1,5 @@
 /* Set this to your deployed backend URL before publishing. */
-const API_BASE_URL = "http://localhost:3000";
+const API_BASE_URL = "https://aether-ai-ga7e.onrender.com";
 
 const $ = (id) => document.getElementById(id);
 const form = $("chatForm");
