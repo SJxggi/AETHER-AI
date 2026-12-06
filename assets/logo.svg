@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">AETHER AI logo</title>
+  <desc id="desc">A stylized violet and white letter A surrounded by an orbital ring and a small star.</desc>
+  <defs>
+    <linearGradient id="g" x1="70" y1="70" x2="430" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F0FF"/>
+      <stop offset=".48" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#090713"/>
+  <path d="M256 76 105 397h69l82-179 82 179h69L256 76Z" fill="url(#g)" filter="url(#glow)"/>
+  <path d="M190 302h132l-20 46H210l-20-46Z" fill="#090713"/>
+  <path d="M65 333c83 34 202 23 309-39 37-22 62-47 73-70-4 42-42 89-104 124-103 58-228 67-278 29Z" fill="none" stroke="#A78BFA" stroke-width="13" stroke-linecap="round"/>
+  <path d="m391 111 9 24 24 9-24 9-9 24-9-24-24-9 24-9 9-24Z" fill="#F5F0FF"/>
+</svg>
